@@ -1,30 +1,557 @@
 <!DOCTYPE html>
-
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Shehnaz Nijumudheen engineering portfolio: ASML optical metrology, semiconductor equipment qualification, BKM troubleshooting, NPI collaboration, AI/ML and computer vision." name="description"/><title>Shehnaz Nijumudheen | AI, Computer Vision &amp; Engineering Portfolio</title>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="description" content="Shehnaz Nijumudheen: optical metrology engineer, former ASML Technical Lead, and AI/ML engineer. Projects in EUV/DUV lithography, computer vision, LLM agents and data science."/>
+<title>Shehnaz Nijumudheen | Engineering Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap"/>
 <style>
-:root{color-scheme:dark;--bg:#070b17;--panel:#101a2b;--line:#28364d;--text:#edf5ff;--muted:#b5c5d7;--cyan:#6ce9e9;--blue:#8caaff;--gold:#f7cf87}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#14284c 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--cyan)}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.wrap{max-width:1160px;margin:auto;padding:0 24px}header{position:sticky;top:0;z-index:10;background:#080e1deF;border-bottom:1px solid var(--line);backdrop-filter:blur(15px)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px}.brand{font-weight:800;letter-spacing:.04em;color:var(--text);text-decoration:none}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:14px}nav a:hover{color:var(--cyan)}.hero{padding:105px 0 85px;display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center}.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--cyan)}h1{font-size:clamp(44px,6vw,76px);line-height:1.08;letter-spacing:-.045em;margin:12px 0 20px}h1 span{color:var(--cyan)}h2{font-size:clamp(30px,3.7vw,43px);line-height:1.18;letter-spacing:-.03em;margin:0 0 14px}h3{line-height:1.3;margin:0 0 12px;font-size:22px}p{margin:0 0 16px;color:var(--muted)}.lead{font-size:19px;max-width:680px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border:1px solid #507b99;border-radius:10px;text-decoration:none;color:var(--text);font-weight:700;background:#14283e;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px);background:#1a3a51}.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#061322}.signal{background:linear-gradient(155deg,#13263d,#0e1729);border:1px solid #33516a;border-radius:22px;padding:26px;box-shadow:0 24px 70px #0006}.signal strong{font-size:16px;color:var(--cyan)}.signal ul{padding-left:20px;color:var(--muted);margin-bottom:0}.signal li{margin:11px 0}section{padding:65px 0}.section-head{max-width:750px;margin-bottom:26px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.project{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}.project.featured{border-color:#438d9b}.tag{display:inline-block;width:max-content;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--cyan);border:1px solid #3a727e;border-radius:30px;padding:3px 10px;margin-bottom:15px}.project ul{padding-left:20px;color:var(--muted);margin:0 0 16px}.project li{margin:7px 0}.tools{font-size:13px;color:var(--gold);margin-top:auto;padding-top:12px}.notice{border-left:3px solid var(--gold);padding:13px 18px;background:#201e20;color:#d9d3c5;border-radius:0 9px 9px 0;margin-top:20px}.band{background:#0d1727;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.skill{padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.skill h3{font-size:18px}.skill p{margin:0}.timeline{border-left:2px solid #3a7989;padding-left:24px}.milestone{position:relative;margin:0 0 29px}.milestone:before{content:"";position:absolute;left:-31px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--cyan)}.date{color:var(--gold);font-size:13px;font-weight:800}.milestone h3{margin:3px 0 5px;font-size:19px}.milestone p{margin:0}.visuals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.visual{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:var(--panel)}.visual img{width:100%;height:200px;object-fit:cover;display:block}.visual .fallback{min-height:200px;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;background:linear-gradient(135deg,#142a43,#10182b);color:var(--muted)}.visual div.caption{padding:15px}.visual strong{display:block}.visual p{font-size:13px;margin:4px 0 0}.contact{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}.contact p{max-width:570px}footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px}@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr);padding:65px 0}.grid,.skills{grid-template-columns:minmax(0,1fr)}.visuals{grid-template-columns:1fr 1fr}header .wrap{align-items:flex-start;flex-direction:column;padding-top:13px;padding-bottom:13px}nav{gap:13px}}@media(max-width:520px){.visuals{grid-template-columns:1fr}.wrap{padding:0 18px}section{padding:48px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+/* Layout: an arcade "game menu" - HUD header, player card hero, quest log, achievements, skill inventory, story-mode timeline. */
+:root{
+  --bg:#0a0d1c; --bg2:#0f1428; --panel:#141b33; --line:#2a3560;
+  --text:#eef2ff; --muted:#aab4d6;
+  --cyan:#5ef2e6; --pink:#ff6fb5; --gold:#ffd166; --lime:#9cf06b; --violet:#a78bfa;
+  --pixel:"Press Start 2P",ui-monospace,monospace;
+  --head:"Space Grotesk",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--body);overflow-x:hidden}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#stars{position:fixed;inset:0;z-index:-2;width:100%;height:100%;pointer-events:none}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:repeating-linear-gradient(to bottom,rgba(255,255,255,.018) 0 1px,transparent 1px 3px),
+  radial-gradient(ellipse 60% 40% at 85% 0%,rgba(94,242,230,.10),transparent 70%),
+  radial-gradient(ellipse 50% 40% at 0% 60%,rgba(255,111,181,.07),transparent 70%)}
+.wrap{max-width:1160px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.pixel{font-family:var(--pixel);font-size:10px;letter-spacing:.06em;text-transform:uppercase;line-height:1.9}
 
-.project,.skill,.visual{min-width:0}.tag{max-width:100%;white-space:normal}.project-image{width:100%;height:180px;object-fit:cover;border-radius:11px;margin:0 0 17px;border:1px solid #315069}.visuals{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.visual img{height:170px}.skills{grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}.project h3{font-size:21px}.project p{color:#c4d3e3}@media(max-width:520px){.project-image{height:155px}}
-/* Playful but restrained: soft aurora, subtle motion and polished project cards. */
-body{background:radial-gradient(ellipse 55% 36% at 92% 4%,rgba(58,126,183,.23),transparent 75%),radial-gradient(ellipse 43% 32% at 4% 43%,rgba(84,85,155,.14),transparent 78%),radial-gradient(ellipse 46% 30% at 94% 78%,rgba(45,140,137,.12),transparent 78%),#080e1b;background-attachment:fixed}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 18% 22%,rgba(108,233,233,.10),transparent 27%),radial-gradient(circle at 78% 64%,rgba(140,170,255,.10),transparent 29%);animation:aurora 22s ease-in-out infinite alternate}
-@keyframes aurora{from{transform:translate3d(-2%,1%,0) scale(1)}to{transform:translate3d(2%,-2%,0) scale(1.08)}}
-.project,.visual,.skill,.signal{transition:transform .32s ease,border-color .32s ease,box-shadow .32s ease}
-.project:hover,.visual:hover,.skill:hover{transform:translateY(-5px);border-color:rgba(108,233,233,.52);box-shadow:0 15px 40px rgba(0,0,0,.18)}
-.project-image,.visual img{transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .6s ease;filter:saturate(1.08)}
-.project:hover .project-image,.visual:hover img{transform:scale(1.035);filter:saturate(1.2)}
-.btn{transition:transform .2s ease,box-shadow .2s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(63,184,205,.15)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body::before{animation:none}.project,.visual,.skill,.signal,.project-image,.visual img,.btn{transition:none}}
-</style></head><body>
-<header><div class="wrap"><a class="brand" href="#top">SHEHNAZ <span style="color:var(--cyan)">/ ENGINEERING</span></a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#visuals">Gallery</a><a href="#contact">Contact</a></nav></div></header>
-<main id="top"><div class="wrap"><div class="hero"><div><div class="eyebrow">AI/ML · Computer vision · Biomedical · Data · Semiconductor systems</div><h1>Where engineering meets intelligence.<br/><span>From hardware to human impact.</span></h1><p class="lead">I'm Shehnaz Nijumudheen, an engineer connecting semiconductor hardware, optical metrology, data, and intelligent systems. As a Technical Lead at ASML, I led a team of 20+ technicians through the integration, alignment and qualification of optical sensors, cameras and lasers on EUV/DUV lithography systems, and owned the final GO/NO-GO release decision. I partnered with NPI and Development &amp; Engineering teams and wrote most of my team's test and troubleshooting procedures. My graduate work extends this foundation into AI/ML, computer vision and data science.</p><p>I bring together electrical engineering, optical metrology, image and signal processing, Python, SQL, machine learning and LLM agents. I'm completing an M.S. in Engineering Data Science and AI at the University of Houston, with expected graduation in December 2026.</p><div class="actions"><a class="btn primary" href="#projects">Explore projects ↓</a><a class="btn" href="https://www.linkedin.com/in/shehnaznijum/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a class="btn" href="mailto:shehnaznijum@gmail.com">Email me ↗</a></div></div><aside aria-label="Engineering disciplines" class="signal"><div class="eyebrow">What I work on</div><strong>Hardware, software and data - connected</strong><ul><li>AI/ML and computer vision</li><li>Optical metrology, imaging and sensor diagnostics</li><li>Semiconductor systems integration, test and verification</li><li>Biomedical sensing, neural interfaces and bioinformatics</li><li>Data analytics, NLP and database applications</li></ul></aside></div></div>
-<section id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects and engineering contributions</h2><p>A cross-disciplinary selection of professional engineering contributions and academic projects. Professional work is described at a non-confidential level.</p></div><div class="grid">
-<article class="project featured"><span class="tag">Academic · LLM agent / AI</span><img alt="Concept illustration of data and AI" class="project-image" loading="lazy" src="images/data-ai.svg"/><h3>Stock Pilot: AI inventory replenishment planner</h3><p>Built a Google Gemini agent that uses function calling to plan inventory decisions with real data, in a team project at the University of Houston.</p><ul><li>The agent calls eight Python tools (forecasting, EOQ, reorder point, cost) on a 31-million-row H&amp;M sales dataset and explains its decisions in a Streamlit app.</li><li>Verified with 45 automated tests (pytest) and a live check in which 0 of 82 reported numbers were invented.</li><li>Benchmarked forecasts against a moving-average baseline.</li></ul><div class="tools">Python · Google Gemini · Function calling · pandas · pytest · Streamlit</div></article>
-<article class="project featured"><span class="tag">ASML · Computer vision / optical diagnostics</span><img alt="Concept illustration of optical diagnostics" class="project-image" loading="lazy" src="images/optical-systems.svg"/><h3>Image-based optical diagnostics &amp; defect localization</h3><p>Used MATLAB-based diagnostic images to investigate optical and sensor performance in precision semiconductor metrology systems.</p><ul><li>Analyzed fringes, patterns and defect signatures to localize particles, scratches and optical abnormalities.</li><li>Narrowed failures across cameras, telescope optics, interferometer components, lenses, prisms and optical fibers.</li><li>Supported component swaps and before/after verification to confirm corrective actions.</li><li>Used and validated a CNN-based model that detects lens defects, checking its results against inspection findings.</li></ul><div class="tools">MATLAB · CNN · Image processing · Optical diagnostics</div></article><article class="project reveal"><span class="tag">ASML · Equipment qualification / manufacturing</span><h3>Sensor qualification and engineering release</h3><p>As Technical Lead, owned the final GO/NO-GO release decision for optical metrology sensors against customer and factory acceptance requirements.</p><ul><li>Led a team of 20+ technicians: set daily priorities and coached them through testing, troubleshooting, corrective actions and verification.</li><li>Reviewed qualification data, inspection photographs and release documentation before every release.</li><li>Kept KPIs and customer requirements within specification from NPI through production.</li></ul><div class="tools">Equipment qualification · Test-data review · Quality · Technical leadership</div></article><article class="project reveal"><span class="tag">ASML · BKM / global knowledge sharing</span><h3>Best Known Methods and recurring error-code guidance</h3><p>Created practical technician-facing troubleshooting references for recurring sensor errors and documented known corrective actions.</p><ul><li>Shared engineering notes and error-code guidance with technicians for repeatable issue resolution.</li><li>Contributed credited error-code findings and corrective-action guidance to ASML’s centralized technical knowledge base associated with Veldhoven, Netherlands, supporting teams at other locations.</li><li>Helped standardize troubleshooting knowledge without disclosing proprietary procedures.</li></ul><div class="tools">BKM · Troubleshooting · Corrective actions · Technical documentation</div></article><article class="project reveal"><span class="tag">ASML · NPI / Development &amp; Engineering</span><h3>NPI collaboration and component improvement</h3><p>Collaborated with NPI and Development &amp; Engineering teams to surface recurring component problems and support manufacturability improvements.</p><ul><li>Provided feedback on problem components and repeated sensor issues observed during integration and testing.</li><li>Participated in discussions of sensor models, component compatibility, design modifications, and qualification results.</li><li>Reviewed BOMs, part revisions, and existing Siemens NX assemblies; verified component discrepancies and created SAP Material Orders for approved removals.</li></ul><div class="tools">NPI · D&amp;E collaboration · BOM · Siemens NX · SAP</div></article>
-<article class="project featured"><span class="tag">ASML · Precision metrology / hardware</span><h3>Precision metrology &amp; semiconductor hardware</h3><p>Supported optical, EUV and DUV hardware through inspection, metrology, integration and production verification.</p><ul><li>Measured wafer-clamp flatness with Zygo interferometry, reading fringe patterns and height maps, and reviewed ion beam figuring (IBF) correction results.</li><li>Used SEM/EDS analysis to identify contamination and trace failures to root cause.</li><li>Actively aligned optical cameras, configured Trioptics optical telescopes and inspected optics under microscopes.</li><li>Investigated how hue differences between original and replacement lenses affected sensor measurements, which supported design changes.</li><li>Supported wafer-table build, cleaning, adhesive bonding, oven-bake, alignment, chamber testing and final verification.</li></ul><div class="tools">Zygo interferometry · SEM/EDS · Active alignment · Vacuum testing · Verification</div></article>
-<article class="project"><span class="tag">ASML · Engineering tools</span><h3>Tool Status Dashboard</h3><p>Co-developed a working, interactive factory-wide dashboard with a four-person team to make manufacturing equipment availability and status easier to see; the project won an internal ASML Shark Tank competition.</p><ul><li>Improved visibility into tool availability and potential downtime for production teams.</li><li>Built and presented a working team solution recognized in an internal innovation competition.</li></ul><div class="tools">Equipment visibility · Manufacturing analytics · Dashboard development · Team innovation</div></article>
-<article class="project featured"><span class="tag">ASML · Systems engineering</span><img alt="Concept illustration of engineering systems integration" class="project-image" loading="lazy" src="images/systems-engineering.svg"/><h3>Opto-electronic system integration and verification</h3><p>Worked across subsystem interfaces to integrate, test and troubleshoot precision semiconductor equipment.</p><ul><li>Translated system-level needs into subsystem requirements and verification activities.</li><li>Collaborated with cross-functional engineering teams during integration and productization.</li><li>Supported sensor calibration, optical performance measurements and fault investigation.</li></ul><div class="tools">Requirements · Integration · Test &amp; validation · Troubleshooting</div></article><article class="project"><span class="tag">ASML · Test systems / CMM</span><h3>Production test stand readiness and CMM programming</h3><p>Owned readiness of the production test stands (PTS) that every sensor was tested on.</p><ul><li>Co-developed Hexagon CMM (PC-DMIS) programs that automate probe paths for hole and bore measurements.</li><li>Calibrated and repaired stands with calipers, micrometers, height gauges and multimeters, and approved every sensor-to-stand assignment.</li><li>Led production workflow control in the MES as the team's approver: routing changes, part orders, repairs and controlled SOP revisions.</li></ul><div class="tools">Hexagon CMM · PC-DMIS · Calibration · MES · SOPs</div></article><article class="project featured"><span class="tag">Biomedical · IoT / sensing</span><img alt="Concept illustration for Smart home neurological monitoring" class="project-image" loading="lazy" src="images/neurological-monitoring.svg"/><h3>Smart home neurological monitoring</h3><p>Investigated how wearable and environmental sensors could support continuous neurological and behavioral monitoring.</p><ul><li>Explored sensor data, behavioral biomarkers and machine-learning approaches.</li><li>Considered how an IoT-based monitoring workflow could bring multiple signals together.</li></ul><div class="tools">Wearable sensors · IoT · Machine learning · Biomedical informatics</div></article><article class="project"><span class="tag">Biomedical · EEG / deep learning</span><img alt="Concept illustration for EEG-based emotion recognition" class="project-image" loading="lazy" src="images/biomedical-eeg.svg"/><h3>EEG-based emotion recognition</h3><p>Built deep-learning models in PyTorch to classify EEG time-series signals.</p><ul><li>Preprocessed physiological signals and extracted features for classification.</li><li>Built and evaluated CNN and BiLSTM models, with edge-AI considerations for wearable applications.</li></ul><div class="tools">PyTorch · EEG · Signal processing · CNN · BiLSTM</div></article><article class="project"><span class="tag">Academic · NLP</span><h3>News classification and headline generation</h3><p>Built a transformer-based workflow for news-topic classification and headline generation.</p><ul><li>Used DistilBERT to classify about 120,000 news articles, with data cleaning and preprocessing.</li><li>Used DistilBART for headline generation and evaluated outputs with ROUGE and BERTScore.</li></ul><div class="tools">Python · Hugging Face Transformers · NLP · Model evaluation</div></article><article class="project"><span class="tag">Academic · SQL / web application</span><h3>Music recommendation and analytics platform</h3><p>Built a database-driven recommendation and analytics application with interactive reporting.</p><ul><li>Combined MySQL, SQL queries and Streamlit dashboards.</li><li>Applied relational data modeling and recommendation workflows.</li></ul><div class="tools">MySQL · Streamlit · SQL · Data visualization</div></article></div><div class="notice"><strong>Portfolio note:</strong> Proprietary ASML designs, internal screenshots, measurements and customer information are intentionally excluded. Public project visuals can be added below.</div></div></section>
-<section class="band" id="experience"><div class="wrap"><div class="section-head"><div class="eyebrow">Background</div><h2>Experience and education</h2></div><div class="timeline"><div class="milestone"><div class="date">Jun 2022 to Dec 2024</div><h3>ASML · Optical Metrology Systems Engineer · Technical Lead</h3><p>Wilton, Connecticut · Led a team of 20+ technicians through integration, alignment, test, fault investigation and qualification of optical sensors on EUV/DUV lithography systems, and owned the final GO/NO-GO release decision. Worked with NPI and Development &amp; Engineering on recurring component issues, served as the customer's technical point of contact, and authored most of the team's procedures and BKM/error-code documentation. Used Python, MATLAB, SAP, MES, Siemens NX and engineering BOMs.</p></div><div class="milestone"><div class="date">Expected Dec 2026</div><h3>University of Houston · M.S., Engineering Data Science and AI, with Honors</h3><p>Graduate study in machine learning, NLP, engineering analytics, neural interfaces and database management, with additional interests in bioinformatics and biomedical technologies.</p></div><div class="milestone"><div class="date">May 2022</div><h3>University of Florida · B.S., Electrical &amp; Electronics Engineering, with Honors</h3><p>Foundation in electrical engineering and engineering systems.</p></div></div></div></section>
-<section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">Capabilities</div><h2>Technical skills</h2></div><div class="skills"><div class="skill reveal"><h3>Semiconductor equipment operations</h3><p>Equipment qualification, GO/NO-GO release, technician support, BKM, SOP updates, error-code troubleshooting, NPI/D&amp;E collaboration, BOM and part revision review, SAP Material Orders.</p></div><div class="skill"><h3>AI &amp; machine learning</h3><p>Machine learning, deep learning, NLP, computer vision, LLM agents, function calling, RAG, PyTorch, Hugging Face, scikit-learn, DistilBERT, DistilBART, CNN and BiLSTM.</p></div><div class="skill"><h3>Programming &amp; analytics</h3><p>Python, SQL, MATLAB, pytest, regression, forecasting, EDA, data cleaning, feature extraction, SPC, DOE, Gage R&amp;R and data visualization.</p></div><div class="skill"><h3>Imaging &amp; optical diagnostics</h3><p>Zygo interferometry, Trioptics optical telescopes, camera active alignment, Hexagon CMM (PC-DMIS), SEM/EDS, image/signal processing, defect localization, sensor characterization and precision inspection.</p></div><div class="skill"><h3>Systems &amp; engineering</h3><p>Systems integration, EUV/DUV lithography, vacuum testing, hardware verification, Siemens NX, SAP and cross-functional troubleshooting.</p></div><div class="skill"><h3>Biomedical &amp; neural systems</h3><p>EEG signal processing, wearable sensing, neural interfaces, bioinformatics, biomedical technologies, CNN, BiLSTM and edge-AI concepts.</p></div><div class="skill"><h3>Data platforms &amp; applications</h3><p>MySQL, SQL Server, Streamlit, Git/GitHub, Jupyter, Excel, dashboards, relational data modeling and engineering analytics.</p></div></div></div></section>
-<section class="band" id="visuals"><div class="wrap"><div class="section-head"><div class="eyebrow">Illustrated engineering portfolio</div><h2>Project gallery</h2><p>Original concept illustrations of the engineering disciplines behind this work. They are not photographs or ASML diagrams.</p></div><div class="visuals"><article class="visual"><img alt="Concept illustration: Precision optical systems" loading="lazy" src="images/optical-systems.svg"/><div class="caption"><strong>Precision optical systems</strong><p>Illustration of a general optical path and alignment workflow.</p></div></article><article class="visual"><img alt="Concept illustration: Systems engineering" loading="lazy" src="images/systems-engineering.svg"/><div class="caption"><strong>Systems engineering</strong><p>Requirements, hardware/software integration and verification.</p></div></article><article class="visual"><img alt="Concept illustration: Biomedical signal processing" loading="lazy" src="images/biomedical-eeg.svg"/><div class="caption"><strong>Biomedical signal processing</strong><p>EEG sensing and signal-analysis concept.</p></div></article><article class="visual"><img alt="Concept illustration: Neurological monitoring" loading="lazy" src="images/neurological-monitoring.svg"/><div class="caption"><strong>Neurological monitoring</strong><p>Wearable sensing and monitoring-dashboard concept.</p></div></article><article class="visual"><img alt="Concept illustration: AI and analytics" loading="lazy" src="images/data-ai.svg"/><div class="caption"><strong>AI and analytics</strong><p>Illustration of engineering data and model evaluation.</p></div></article></div></div></section>
-<section id="contact"><div class="wrap contact"><div><div class="eyebrow">Connect</div><h2>Let's build something precise.</h2><p>Interested in AI/ML, computer vision, semiconductor and optical systems, biomedical technology or data-driven engineering? Connect with me by email or LinkedIn.</p></div><div class="actions"><a class="btn primary" href="mailto:shehnaznijum@gmail.com">shehnaznijum@gmail.com ↗</a><a class="btn" href="https://www.linkedin.com/in/shehnaznijum/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></div></div></section></main><footer><div class="wrap">© <span id="year">2026</span> Shehnaz Nijumudheen · Engineering portfolio · Built for GitHub Pages</div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+/* HUD header */
+header{position:sticky;top:0;z-index:20;background:rgba(10,13,28,.86);backdrop-filter:blur(12px);border-bottom:2px solid var(--line)}
+.hud{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:66px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.brand .p1{color:var(--gold)}
+.brand .heart{color:var(--pink);animation:beat 1.4s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{font-family:var(--pixel);font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-decoration:none;padding:8px 10px;border:2px solid transparent;border-radius:4px}
+nav a:hover{color:var(--cyan);border-color:var(--line)}
+.xp{height:6px;background:#1a2244;position:relative;overflow:hidden}
+.xp span{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,var(--cyan),var(--lime),var(--gold));box-shadow:0 0 12px var(--cyan)}
+.xp-label{position:absolute;right:max(20px,env(safe-area-inset-right,0px));top:72px;font-family:var(--pixel);font-size:8px;color:var(--lime)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:44px;align-items:center;padding-block:80px 70px}
+.blink{color:var(--gold)}
+.blink::after{content:"_";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+h1{font-family:var(--head);font-size:clamp(40px,6vw,72px);line-height:1.05;letter-spacing:-.03em;margin:16px 0 14px;text-wrap:balance}
+.role-line{font-family:var(--head);font-size:clamp(20px,2.6vw,28px);color:var(--cyan);min-height:1.5em;margin:0 0 18px}
+.role-line .cursor{display:inline-block;width:.55em;height:1em;background:var(--cyan);vertical-align:-.12em;margin-left:3px;animation:blink 1s steps(1) infinite}
+.lead{color:var(--muted);font-size:18px;max-width:640px;margin:0 0 14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{font-family:var(--pixel);font-size:10px;text-transform:uppercase;letter-spacing:.05em;display:inline-flex;align-items:center;gap:8px;padding:14px 18px;border:2px solid var(--line);border-radius:6px;background:var(--panel);color:var(--text);text-decoration:none;box-shadow:0 4px 0 #050712;transition:transform .12s,box-shadow .12s,border-color .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 6px 0 #050712,0 0 18px rgba(94,242,230,.25)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #050712}
+.btn.start{background:var(--gold);border-color:var(--gold);color:#1b1300;animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 4px 0 #6b4f00,0 0 0 0 rgba(255,209,102,.5)}50%{box-shadow:0 4px 0 #6b4f00,0 0 0 10px rgba(255,209,102,0)}}
+
+/* Player card */
+.card{background:linear-gradient(160deg,#18214099,#10162d);border:2px solid var(--line);border-radius:14px;padding:22px;position:relative;box-shadow:0 0 0 4px #0b0f20,0 20px 60px rgba(0,0,0,.45)}
+.card::before{content:"";position:absolute;inset:-2px;border-radius:14px;padding:2px;background:linear-gradient(130deg,var(--cyan),transparent 40%,transparent 60%,var(--pink));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.card-top{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.avatar{width:62px;height:62px;flex:none;image-rendering:pixelated;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.card h2{font-family:var(--head);font-size:21px;margin:0}
+.card .cls{color:var(--gold)}
+.stats{display:grid;gap:9px;margin:0;padding:0;list-style:none}
+.stats li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:baseline;font-size:14px}
+.stats .k{font-family:var(--pixel);font-size:8px;color:var(--muted);text-transform:uppercase}
+.stats .v{color:var(--text)}
+.bar{height:10px;background:#0b1024;border:2px solid var(--line);border-radius:3px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--lime) 0 8px,#7bd14f 8px 10px);animation:fill 1.6s ease-out both}
+@keyframes fill{from{width:0}}
+
+/* Sections */
+section{padding-block:70px}
+.band{background:rgba(15,20,40,.6);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:28px}
+.sec-head .pixel{color:var(--pink)}
+h2.title{font-family:var(--head);font-size:clamp(30px,3.6vw,42px);line-height:1.15;letter-spacing:-.02em;margin:10px 0 10px;text-wrap:balance}
+.sec-head p{color:var(--muted);margin:0}
+
+/* Achievements */
+.ach{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.badge{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:16px;position:relative;overflow:hidden;min-width:0}
+.badge::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-20deg);animation:shine 5s ease-in-out infinite}
+.badge:nth-child(2)::after{animation-delay:.8s}.badge:nth-child(3)::after{animation-delay:1.6s}.badge:nth-child(4)::after{animation-delay:2.4s}.badge:nth-child(5)::after{animation-delay:3.2s}.badge:nth-child(6)::after{animation-delay:4s}
+@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+.trophy{flex:none;width:44px;height:44px;border-radius:8px;display:grid;place-items:center;font-family:var(--pixel);font-size:14px;color:#1b1300;background:var(--gold);box-shadow:inset 0 -4px 0 rgba(0,0,0,.2)}
+.trophy.c{background:var(--cyan)}.trophy.p{background:var(--pink)}.trophy.l{background:var(--lime)}.trophy.v{background:var(--violet)}
+.badge .pixel{color:var(--gold);font-size:8px}
+.badge strong{display:block;font-family:var(--head);font-size:17px;margin:2px 0 3px}
+.badge p{margin:0;color:var(--muted);font-size:14px}
+
+/* Quest log */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font-family:var(--pixel);font-size:9px;text-transform:uppercase;padding:10px 12px;border-radius:5px;border:2px solid var(--line);background:var(--bg2);color:var(--muted);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--cyan);border-color:var(--cyan);color:#04201d}
+.quests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.quest{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;min-width:0;transition:transform .25s,border-color .25s,box-shadow .25s}
+.quest:hover{transform:translateY(-5px);border-color:var(--cyan);box-shadow:0 14px 34px rgba(0,0,0,.35),0 0 0 1px rgba(94,242,230,.25)}
+.quest.main{border-color:#3d6f86}
+.quest[hidden]{display:none}
+.q-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.chip{font-family:var(--pixel);font-size:8px;text-transform:uppercase;padding:5px 8px;border-radius:4px;border:2px solid currentColor;line-height:1.4;max-width:100%}
+.chip.mq{color:var(--gold)}.chip.sq{color:var(--violet)}.chip.asml{color:var(--cyan)}.chip.ai{color:var(--pink)}.chip.bio{color:var(--lime)}
+.q-img{width:100%;height:170px;object-fit:cover;border-radius:8px;border:2px solid var(--line);margin-bottom:14px;transition:transform .5s}
+.quest:hover .q-img{transform:scale(1.02)}
+.quest h3{font-family:var(--head);font-size:21px;line-height:1.25;margin:0 0 8px}
+.quest p{color:#c3cbe8;margin:0 0 10px}
+.quest ul{margin:0 0 14px;padding-left:20px;color:var(--muted)}
+.quest li{margin:6px 0}
+.loot{margin-top:auto;padding-top:12px;border-top:2px dashed var(--line);font-size:13px;color:var(--gold)}
+.loot b{font-family:var(--pixel);font-size:8px;color:var(--muted);margin-right:6px}
+.notice{margin-top:22px;padding:14px 18px;border:2px solid var(--line);border-left:6px solid var(--gold);border-radius:8px;background:var(--bg2);color:var(--muted);font-size:14px}
+
+/* Skill inventory */
+.inv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.slot{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:18px;min-width:0}
+.slot h3{font-family:var(--head);font-size:17px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.slot h3 .pixel{font-size:8px;color:var(--bg);background:var(--cyan);padding:4px 6px;border-radius:3px}
+.items{display:flex;flex-wrap:wrap;gap:7px}
+.items span{font-size:13px;padding:5px 9px;border-radius:5px;background:#0d1330;border:1px solid var(--line);color:var(--text);transition:transform .15s,border-color .15s}
+.items span:hover{transform:translateY(-2px);border-color:var(--pink)}
+
+/* Story mode */
+.story{position:relative;padding-left:34px}
+.story::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:4px;background:repeating-linear-gradient(to bottom,var(--line) 0 8px,transparent 8px 14px)}
+.cp{position:relative;margin-bottom:30px}
+.cp::before{content:"";position:absolute;left:-31px;top:4px;width:18px;height:18px;background:var(--gold);box-shadow:inset 0 -4px 0 rgba(0,0,0,.25);border-radius:3px}
+.cp.now::before{background:var(--lime);animation:beat 1.6s ease-in-out infinite}
+.cp .pixel{color:var(--gold);font-size:8px}
+.cp h3{font-family:var(--head);font-size:20px;margin:4px 0 6px}
+.cp p{margin:0;color:var(--muted);max-width:780px}
+
+.art{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.art figure{margin:0;background:var(--panel);border:2px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.art img{width:100%;height:150px;object-fit:cover;display:block;transition:transform .5s}
+.art figure:hover img{transform:scale(1.05)}
+.art figcaption{padding:12px 14px;font-size:13px;color:var(--muted)}
+.art figcaption strong{display:block;color:var(--text);font-family:var(--head)}
+
+/* Contact */
+.continue{text-align:center;padding-block:80px}
+.continue h2{font-family:var(--pixel);font-size:clamp(18px,3vw,28px);line-height:1.5;margin:0 0 10px;color:var(--gold)}
+.countdown{font-family:var(--pixel);font-size:42px;color:var(--pink);margin:6px 0 14px}
+.continue p{color:var(--muted);max-width:560px;margin:0 auto}
+.continue .actions{justify-content:center}
+footer{border-top:2px solid var(--line);padding-block:22px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.secret{font-family:var(--pixel);font-size:8px;color:#58628a}
+
+/* Toast for achievements */
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:50;display:flex;gap:12px;align-items:center;background:#11183a;border:2px solid var(--gold);border-radius:10px;padding:12px 16px;box-shadow:0 10px 40px rgba(0,0,0,.5);transition:transform .45s cubic-bezier(.2,1.4,.4,1),visibility 0s .45s;visibility:hidden;max-width:calc(100% - 32px)}
+.toast.show{transform:translate(-50%,0);visibility:visible;transition:transform .45s cubic-bezier(.2,1.4,.4,1)}
+.toast .trophy{width:36px;height:36px;font-size:12px}
+.toast .pixel{color:var(--gold);font-size:8px}
+.toast strong{display:block;font-size:14px}
+.confetti{position:fixed;top:-12px;width:8px;height:12px;z-index:49;pointer-events:none;animation:drop linear forwards}
+@keyframes drop{to{transform:translateY(105vh) rotate(720deg)}}
+
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding-block:56px}.quests{grid-template-columns:minmax(0,1fr)}.xp-label{display:none}}
+@media(max-width:520px){nav a{padding:6px 7px;font-size:8px}.stats li{grid-template-columns:92px minmax(0,1fr)}section{padding-block:52px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap hud">
+    <a class="brand pixel" href="#top"><span class="heart" aria-hidden="true">&#9829;</span><span><span class="p1">P1</span> SHEHNAZ</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#achievements">Achievements</a>
+      <a href="#quests">Quests</a>
+      <a href="#skills">Skills</a>
+      <a href="#story">Story</a>
+      <a href="#contact">Co-op</a>
+    </nav>
+  </div>
+  <div class="xp" aria-hidden="true"><span id="xpbar"></span></div>
+  <div class="xp-label" id="xplabel" aria-hidden="true">XP 0%</div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="pixel blink">Press start</div>
+      <h1>Hi, I'm Shehnaz Nijumudheen.</h1>
+      <p class="role-line" aria-live="polite"><span id="role">Optical Metrology Engineer</span><span class="cursor" aria-hidden="true"></span></p>
+      <p class="lead">I connect precision optics, semiconductor hardware and AI. As a Technical Lead at ASML, I led a team of 20+ technicians through the integration, alignment and qualification of optical sensors, cameras and lasers on EUV/DUV lithography systems, and owned the final GO/NO-GO release decision.</p>
+      <p class="lead">Now I'm leveling up with an M.S. in Engineering Data Science and AI at the University of Houston (December 2026), building LLM agents, computer vision and machine learning models.</p>
+      <div class="actions">
+        <a class="btn start" href="#quests">&#9654; Start game</a>
+        <a class="btn" href="https://www.linkedin.com/in/shehnaznijum/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+        <a class="btn" href="#contact">Co-op with me</a>
+      </div>
+    </div>
+
+    <aside class="card" aria-label="Player card">
+      <div class="card-top">
+        <svg class="avatar" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges">
+          <rect x="4" y="1" width="8" height="3" fill="#2b1a3a"/><rect x="3" y="3" width="10" height="2" fill="#2b1a3a"/>
+          <rect x="4" y="5" width="8" height="5" fill="#f2c7a5"/><rect x="3" y="5" width="1" height="6" fill="#2b1a3a"/><rect x="12" y="5" width="1" height="6" fill="#2b1a3a"/>
+          <rect x="5" y="7" width="2" height="1" fill="#0a0d1c"/><rect x="9" y="7" width="2" height="1" fill="#0a0d1c"/>
+          <rect x="4" y="6" width="4" height="3" fill="none" stroke="#5ef2e6" stroke-width=".5"/><rect x="8" y="6" width="4" height="3" fill="none" stroke="#5ef2e6" stroke-width=".5"/>
+          <rect x="7" y="9" width="2" height="1" fill="#ff6fb5"/>
+          <rect x="3" y="11" width="10" height="4" fill="#5ef2e6"/><rect x="7" y="11" width="2" height="4" fill="#ffd166"/>
+        </svg>
+        <div>
+          <div class="pixel" style="color:var(--muted);font-size:8px">Player 1</div>
+          <h2>Shehnaz</h2>
+          <div class="cls">Optics + AI Engineer</div>
+        </div>
+      </div>
+      <ul class="stats">
+        <li><span class="k">Experience</span><span class="v">2.5+ years at ASML<div class="bar"><i style="width:62%"></i></div></span></li>
+        <li><span class="k">Party led</span><span class="v">20+ technicians</span></li>
+        <li><span class="k">Power</span><span class="v">Final GO/NO-GO authority</span></li>
+        <li><span class="k">Home base</span><span class="v">Houston, Texas</span></li>
+        <li><span class="k">Next level</span><span class="v">M.S. complete, Dec 2026<div class="bar"><i style="width:92%"></i></div></span></li>
+      </ul>
+    </aside>
+  </div>
+
+  <section id="achievements" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="pixel">Achievements unlocked</div>
+        <h2 class="title">Highlights so far</h2>
+      </div>
+      <div class="ach">
+        <div class="badge"><div class="trophy" aria-hidden="true">&#9733;</div><div><div class="pixel">Legendary</div><strong>Shark Tank Champion</strong><p>Co-developed a factory-wide tool status dashboard that won ASML's internal Shark Tank competition.</p></div></div>
+        <div class="badge"><div class="trophy c" aria-hidden="true">20+</div><div><div class="pixel">Party leader</div><strong>Technical Lead</strong><p>Led and coached a team of 20+ technicians through testing, troubleshooting and qualification.</p></div></div>
+        <div class="badge"><div class="trophy p" aria-hidden="true">&#10003;</div><div><div class="pixel">Final boss</div><strong>GO/NO-GO Authority</strong><p>Owned the final release decision for optical sensors on EUV/DUV lithography systems.</p></div></div>
+        <div class="badge"><div class="trophy l" aria-hidden="true">0</div><div><div class="pixel">Perfect run</div><strong>0 of 82 Invented</strong><p>My Stock Pilot LLM agent reported 82 numbers in a live test, and none were made up.</p></div></div>
+        <div class="badge"><div class="trophy v" aria-hidden="true">&#9998;</div><div><div class="pixel">Lore keeper</div><strong>Procedure Author</strong><p>Wrote most of my team's test, qualification and troubleshooting procedures, credited as author.</p></div></div>
+        <div class="badge"><div class="trophy" aria-hidden="true">x2</div><div><div class="pixel">Combo</div><strong>Honors, Twice</strong><p>B.S. Electrical Engineering (Florida) and M.S. Data Science and AI (Houston), both with honors.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quests">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="pixel">Quest log</div>
+        <h2 class="title">Projects and engineering work</h2>
+        <p>Professional and academic work. ASML work is described at a non-confidential level.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter quests">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="asml" aria-pressed="false">ASML</button>
+        <button type="button" data-f="ai" aria-pressed="false">AI / Data</button>
+        <button type="button" data-f="bio" aria-pressed="false">Biomedical</button>
+      </div>
+      <div class="quests">
+
+        <article class="quest main" data-cat="ai">
+          <div class="q-meta"><span class="chip mq">Main quest</span><span class="chip ai">LLM agent</span></div>
+          <img class="q-img" src="images/data-ai.svg" alt="Concept illustration of data and AI" loading="lazy"/>
+          <h3>Stock Pilot: AI inventory replenishment planner</h3>
+          <p>Built a Google Gemini agent that uses function calling to plan inventory decisions with real data, in a team project at the University of Houston.</p>
+          <ul>
+            <li>The agent calls eight Python tools (forecasting, EOQ, reorder point, cost) on a 31-million-row H&amp;M sales dataset and explains its decisions in a Streamlit app.</li>
+            <li>Verified with 45 automated tests (pytest) and a live check in which 0 of 82 reported numbers were invented.</li>
+            <li>Benchmarked forecasts against a moving-average baseline.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Python · Google Gemini · Function calling · pandas · pytest · Streamlit</div>
+        </article>
+
+        <article class="quest main" data-cat="asml">
+          <div class="q-meta"><span class="chip mq">Main quest</span><span class="chip asml">ASML</span></div>
+          <img class="q-img" src="images/optical-systems.svg" alt="Concept illustration of optical diagnostics" loading="lazy"/>
+          <h3>Image-based optical diagnostics and defect localization</h3>
+          <p>Used MATLAB-based diagnostic images to investigate optical and sensor performance in precision semiconductor metrology systems.</p>
+          <ul>
+            <li>Analyzed fringes, patterns and defect signatures to localize particles, scratches and optical abnormalities.</li>
+            <li>Narrowed failures across cameras, telescope optics, interferometer components, lenses, prisms and optical fibers.</li>
+            <li>Used and validated a CNN-based model that detects lens defects, checking its results against inspection findings.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>MATLAB · CNN · Image processing · Optical diagnostics</div>
+        </article>
+
+        <article class="quest main" data-cat="asml">
+          <div class="q-meta"><span class="chip mq">Main quest</span><span class="chip asml">ASML</span></div>
+          <h3>Precision metrology and semiconductor hardware</h3>
+          <p>Supported optical, EUV and DUV hardware through inspection, metrology, integration and production verification.</p>
+          <ul>
+            <li>Measured wafer-clamp flatness with Zygo interferometry, reading fringe patterns and height maps, and reviewed ion beam figuring (IBF) correction results.</li>
+            <li>Used SEM/EDS analysis to identify contamination and trace failures to root cause.</li>
+            <li>Actively aligned optical cameras, configured Trioptics optical telescopes and inspected optics under microscopes.</li>
+            <li>Investigated how hue differences between original and replacement lenses affected sensor measurements, which supported design changes.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Zygo interferometry · SEM/EDS · Active alignment · Trioptics · Verification</div>
+        </article>
+
+        <article class="quest" data-cat="asml">
+          <div class="q-meta"><span class="chip sq">Boss fight</span><span class="chip asml">ASML</span></div>
+          <h3>Sensor qualification and engineering release</h3>
+          <p>As Technical Lead, owned the final GO/NO-GO release decision for optical metrology sensors against customer and factory acceptance requirements.</p>
+          <ul>
+            <li>Led a team of 20+ technicians: set daily priorities and coached them through testing, troubleshooting, corrective actions and verification.</li>
+            <li>Reviewed qualification data, inspection photographs and release documentation before every release.</li>
+            <li>Kept KPIs and customer requirements within specification from NPI through production.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Equipment qualification · Test-data review · Quality · Leadership</div>
+        </article>
+
+        <article class="quest" data-cat="asml">
+          <div class="q-meta"><span class="chip sq">Side quest</span><span class="chip asml">ASML</span></div>
+          <h3>Production test stands and CMM programming</h3>
+          <p>Owned readiness of the production test stands (PTS) that every sensor was tested on.</p>
+          <ul>
+            <li>Co-developed Hexagon CMM (PC-DMIS) programs that automate probe paths for hole and bore measurements.</li>
+            <li>Calibrated and repaired stands with calipers, micrometers, height gauges and multimeters, and approved every sensor-to-stand assignment.</li>
+            <li>Led production workflow control in the MES as the team's approver: routing changes, part orders, repairs and controlled SOP revisions.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Hexagon CMM · PC-DMIS · Calibration · MES · SOPs</div>
+        </article>
+
+        <article class="quest" data-cat="asml">
+          <div class="q-meta"><span class="chip mq">Main quest</span><span class="chip asml">ASML</span></div>
+          <img class="q-img" src="images/systems-engineering.svg" alt="Concept illustration of systems integration" loading="lazy"/>
+          <h3>Opto-electronic system integration and verification</h3>
+          <p>Worked across subsystem interfaces to integrate, test and troubleshoot precision semiconductor equipment.</p>
+          <ul>
+            <li>Translated system-level needs into subsystem requirements and verification activities.</li>
+            <li>Collaborated with cross-functional engineering teams during integration and productization.</li>
+            <li>Supported sensor calibration, optical performance measurements and fault investigation.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Requirements · Integration · Test and validation · Troubleshooting</div>
+        </article>
+
+        <article class="quest" data-cat="asml">
+          <div class="q-meta"><span class="chip sq">Side quest</span><span class="chip asml">ASML</span></div>
+          <h3>NPI collaboration and component improvement</h3>
+          <p>Worked with NPI and Development &amp; Engineering teams to surface recurring component problems and support manufacturability improvements.</p>
+          <ul>
+            <li>Gave feedback on problem components and repeated sensor issues seen during integration and testing.</li>
+            <li>Took part in discussions of sensor models, component compatibility, design changes and qualification results.</li>
+            <li>Reviewed BOMs, part revisions and Siemens NX assemblies, verified component discrepancies and created SAP material orders.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>NPI · BOM review · Siemens NX · SAP</div>
+        </article>
+
+        <article class="quest" data-cat="asml">
+          <div class="q-meta"><span class="chip sq">Side quest</span><span class="chip asml">ASML</span></div>
+          <h3>Best Known Methods and error-code guidance</h3>
+          <p>Created technician-facing troubleshooting references for recurring sensor errors and their corrective actions.</p>
+          <ul>
+            <li>Shared engineering notes and error-code guidance so issues could be resolved the same way every time.</li>
+            <li>Contributed credited findings to ASML's central technical knowledge base in Veldhoven, Netherlands, supporting teams at other sites.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Troubleshooting · Corrective actions · Technical writing</div>
+        </article>
+
+        <article class="quest" data-cat="asml">
+          <div class="q-meta"><span class="chip mq">Legendary</span><span class="chip asml">ASML</span></div>
+          <h3>Tool Status Dashboard</h3>
+          <p>Co-developed a working, interactive factory-wide dashboard with a four-person team to show manufacturing equipment status and availability at a glance. It won ASML's internal Shark Tank competition.</p>
+          <ul>
+            <li>Gave production teams better visibility into tool availability and potential downtime.</li>
+            <li>Built and pitched the solution to leadership.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Dashboards · Manufacturing analytics · Team innovation</div>
+        </article>
+
+        <article class="quest" data-cat="ai bio">
+          <div class="q-meta"><span class="chip sq">Side quest</span><span class="chip bio">Biomedical</span><span class="chip ai">Deep learning</span></div>
+          <img class="q-img" src="images/biomedical-eeg.svg" alt="Concept illustration of EEG signals" loading="lazy"/>
+          <h3>EEG-based emotion recognition</h3>
+          <p>Built deep-learning models in PyTorch to classify EEG time-series signals.</p>
+          <ul>
+            <li>Preprocessed physiological signals and extracted features for classification.</li>
+            <li>Built and evaluated CNN and BiLSTM models, with edge-AI considerations for wearables.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>PyTorch · EEG · Signal processing · CNN · BiLSTM</div>
+        </article>
+
+        <article class="quest" data-cat="bio">
+          <div class="q-meta"><span class="chip sq">Side quest</span><span class="chip bio">Biomedical</span></div>
+          <img class="q-img" src="images/neurological-monitoring.svg" alt="Concept illustration of neurological monitoring" loading="lazy"/>
+          <h3>Smart home neurological monitoring</h3>
+          <p>Investigated how wearable and environmental sensors could support continuous neurological and behavioral monitoring.</p>
+          <ul>
+            <li>Explored sensor data, behavioral biomarkers and machine-learning approaches.</li>
+            <li>Considered how an IoT-based workflow could bring multiple signals together.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Wearable sensors · IoT · Machine learning</div>
+        </article>
+
+        <article class="quest" data-cat="ai">
+          <div class="q-meta"><span class="chip sq">Side quest</span><span class="chip ai">NLP</span></div>
+          <h3>News classification and headline generation</h3>
+          <p>Built a transformer-based workflow for news-topic classification and headline generation.</p>
+          <ul>
+            <li>Used DistilBERT to classify about 120,000 news articles, with data cleaning and preprocessing.</li>
+            <li>Used DistilBART for headline generation and evaluated outputs with ROUGE and BERTScore.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>Python · Hugging Face Transformers · NLP · Model evaluation</div>
+        </article>
+
+        <article class="quest" data-cat="ai">
+          <div class="q-meta"><span class="chip sq">Side quest</span><span class="chip ai">Data app</span></div>
+          <h3>Music recommendation and analytics platform</h3>
+          <p>Built a database-driven recommendation and analytics app with interactive reporting.</p>
+          <ul>
+            <li>Designed a MySQL database and combined SQL queries with Streamlit dashboards.</li>
+            <li>Applied relational data modeling and recommendation workflows.</li>
+          </ul>
+          <div class="loot"><b>Loot</b>MySQL · SQL · Streamlit · Data visualization</div>
+        </article>
+
+      </div>
+      <div class="notice">Proprietary ASML designs, screenshots, measurements and customer information are intentionally left out. Illustrations are original concept art, not photographs.</div>
+    </div>
+  </section>
+
+  <section id="skills" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="pixel">Inventory</div>
+        <h2 class="title">Skills and tools</h2>
+      </div>
+      <div class="inv">
+        <div class="slot"><h3><span class="pixel">01</span>Optics and metrology</h3><div class="items"><span>Zygo interferometry</span><span>Trioptics telescopes</span><span>Camera active alignment</span><span>Hexagon CMM (PC-DMIS)</span><span>SEM/EDS</span><span>Optical microscopes</span><span>Defect localization</span></div></div>
+        <div class="slot"><h3><span class="pixel">02</span>Semiconductor equipment</h3><div class="items"><span>EUV/DUV lithography</span><span>Qualification</span><span>GO/NO-GO release</span><span>NPI</span><span>MES</span><span>SOPs</span><span>Root cause analysis</span><span>SAP</span><span>Siemens NX</span></div></div>
+        <div class="slot"><h3><span class="pixel">03</span>AI and machine learning</h3><div class="items"><span>LLM agents</span><span>Function calling</span><span>RAG</span><span>PyTorch</span><span>Hugging Face</span><span>scikit-learn</span><span>CNN</span><span>BiLSTM</span><span>Computer vision</span><span>NLP</span></div></div>
+        <div class="slot"><h3><span class="pixel">04</span>Programming and data</h3><div class="items"><span>Python</span><span>pandas</span><span>NumPy</span><span>SQL</span><span>MySQL</span><span>MATLAB</span><span>pytest</span><span>Streamlit</span><span>Git</span><span>Jupyter</span></div></div>
+        <div class="slot"><h3><span class="pixel">05</span>Quality and statistics</h3><div class="items"><span>SPC</span><span>DOE</span><span>Gage R&amp;R</span><span>Cp/Cpk</span><span>Lean</span><span>Six Sigma</span></div></div>
+        <div class="slot"><h3><span class="pixel">06</span>Biomedical</h3><div class="items"><span>EEG signal processing</span><span>Wearable sensing</span><span>Biomedical technologies</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="pixel">Story mode</div>
+        <h2 class="title">Experience and education</h2>
+      </div>
+      <div class="story">
+        <div class="cp now"><div class="pixel">Level 3 · Expected Dec 2026</div><h3>University of Houston · M.S., Engineering Data Science and AI, with Honors</h3><p>Machine learning, NLP, engineering analytics, statistics and database management.</p></div>
+        <div class="cp"><div class="pixel">Level 2 · Jun 2022 to Dec 2024</div><h3>ASML · Optical Metrology Systems Engineer · Technical Lead</h3><p>Wilton, Connecticut. Led a team of 20+ technicians through integration, alignment, test, fault investigation and qualification of optical sensors on EUV/DUV lithography systems, and owned the final GO/NO-GO release decision. Worked with NPI and Development &amp; Engineering, served as the customer's technical point of contact, and authored most of the team's procedures.</p></div>
+        <div class="cp"><div class="pixel">Level 1 · May 2022</div><h3>University of Florida · B.S., Electrical &amp; Electronics Engineering, with Honors</h3><p>Foundation in electrical engineering, signals and systems.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="continue">
+    <div class="wrap">
+      <h2>Continue?</h2>
+      <div class="countdown" id="count" aria-hidden="true">9</div>
+      <p>Looking for a player 2 in optics, semiconductors or AI? I'm available from February 2027. Let's team up.</p>
+      <div class="actions">
+        <a class="btn start" href="mailto:shehnaznijum@gmail.com">&#9993; shehnaznijum@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/shehnaznijum/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Shehnaz Nijumudheen · Engineering portfolio</span>
+    <span class="secret">Hint: try &#8593; &#8593; &#8595; &#8595; &#8592; &#8594; &#8592; &#8594; B A</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><div class="trophy" aria-hidden="true">&#9733;</div><div><div class="pixel">Achievement unlocked</div><strong id="toastText">Explorer</strong></div></div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Starfield */
+  var c = document.getElementById('stars'), x = c.getContext('2d'), stars = [], W, H;
+  function size(){ W = c.width = innerWidth; H = c.height = innerHeight;
+    stars = []; var n = Math.min(160, Math.floor(W*H/9000));
+    for (var i=0;i<n;i++) stars.push({x:Math.random()*W,y:Math.random()*H,s:Math.random()*2+0.5,v:Math.random()*0.35+0.08,t:Math.random()*6});
+  }
+  function draw(){ x.clearRect(0,0,W,H);
+    for (var i=0;i<stars.length;i++){ var st=stars[i]; st.t+=0.03;
+      var a = 0.35+0.35*Math.sin(st.t);
+      x.fillStyle = i%7===0 ? 'rgba(94,242,230,'+a+')' : (i%11===0 ? 'rgba(255,111,181,'+a+')' : 'rgba(220,228,255,'+a+')');
+      x.fillRect(Math.round(st.x),Math.round(st.y),st.s,st.s);
+      if(!reduce){ st.y += st.v; if(st.y>H){ st.y=-2; st.x=Math.random()*W; } }
+    }
+    if(!reduce) requestAnimationFrame(draw);
+  }
+  size(); draw(); addEventListener('resize', function(){ size(); if(reduce) draw(); });
+
+  /* Typewriter roles */
+  var roles = ['Optical Metrology Engineer','Former ASML Technical Lead','AI and Machine Learning Engineer','Semiconductor Equipment Engineer','Data Scientist'];
+  var el = document.getElementById('role'), ri = 0, ci = roles[0].length, del = true;
+  function type(){
+    if (reduce) return;
+    var r = roles[ri];
+    if (del){ ci--; if (ci<=0){ del=false; ri=(ri+1)%roles.length; } }
+    else { ci++; if (ci>=roles[ri].length){ del=true; el.textContent=roles[ri]; return setTimeout(type,1800); } }
+    el.textContent = roles[ri].slice(0, Math.max(ci,0)) || ' ';
+    setTimeout(type, del ? 35 : 70);
+  }
+  setTimeout(type, 2200);
+
+  /* XP bar = scroll progress, plus a one-time achievement at the end */
+  var bar = document.getElementById('xpbar'), lbl = document.getElementById('xplabel'), done = false;
+  function onScroll(){
+    var h = document.documentElement, max = h.scrollHeight - innerHeight;
+    var p = max>0 ? Math.min(100, Math.round(h.scrollTop/max*100)) : 100;
+    bar.style.width = p+'%'; lbl.textContent = 'XP '+p+'%';
+    if (p>=98 && !done){ done = true; toast('Completionist: you read the whole portfolio'); }
+  }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* Quest filters */
+  var btns = document.querySelectorAll('.filters button'), quests = document.querySelectorAll('.quest');
+  btns.forEach(function(b){ b.addEventListener('click', function(){
+    btns.forEach(function(o){ o.setAttribute('aria-pressed', o===b ? 'true' : 'false'); });
+    var f = b.dataset.f;
+    quests.forEach(function(q){ q.hidden = !(f==='all' || q.dataset.cat.split(' ').indexOf(f) > -1); });
+  }); });
+
+  /* Continue countdown loops 9 to 0 */
+  var cnt = document.getElementById('count'), n = 9;
+  if(!reduce) setInterval(function(){ n = n<=0 ? 9 : n-1; cnt.textContent = n; }, 1000);
+
+  /* Toast */
+  var t = document.getElementById('toast'), tt = document.getElementById('toastText'), timer;
+  function toast(msg){ tt.textContent = msg; t.classList.add('show'); clearTimeout(timer); timer = setTimeout(function(){ t.classList.remove('show'); }, 3600); }
+
+  /* Konami code easter egg */
+  var code = ['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'], pos = 0;
+  addEventListener('keydown', function(e){
+    var k = e.key.length===1 ? e.key.toLowerCase() : e.key;
+    pos = (k===code[pos]) ? pos+1 : (k===code[0] ? 1 : 0);
+    if (pos===code.length){ pos = 0; toast('Secret found: +30 lives. Thanks for playing!'); confetti(); }
+  });
+  function confetti(){
+    if (reduce) return;
+    var cols = ['#5ef2e6','#ff6fb5','#ffd166','#9cf06b','#a78bfa'];
+    for (var i=0;i<80;i++){ var d=document.createElement('div'); d.className='confetti';
+      d.style.left=Math.random()*100+'vw'; d.style.background=cols[i%cols.length];
+      d.style.animationDuration=(1.8+Math.random()*1.8)+'s'; d.style.animationDelay=(Math.random()*0.6)+'s';
+      document.body.appendChild(d); setTimeout(function(n){ n.remove(); }.bind(null,d), 4200); }
+  }
+})();
+</script>
+</body>
+</html>
